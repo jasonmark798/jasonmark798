@@ -36,7 +36,8 @@
 <table style="border: none;">  
    <tr>
      <td>
-        <img align="left" height="50" width="50" alt="wireshark-icon" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/wireshark.png">
+        <img align="center" height="50" width="50" alt="wireshark-icon" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/wireshark.png">
+        <img align="center" height="50" width="50" alt="nmap-icon" src="https://nmap.org/images/nmap-logo-256x256.png".
      </td>
    </tr>  
 </table> 
