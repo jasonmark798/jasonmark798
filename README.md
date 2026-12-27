@@ -22,9 +22,27 @@
 
   </td>
   </tr>
+  </table> 
+      
+<h3>👨‍💻 Aprendendo atualmente:</h3>
+
+      
+
+
+<br>
+<br>
+<div style="display: inline_block">
+  
+<table style="border: none;">  
+   <tr>
+     <td>
+        <img align="left" height="50" width="50" alt="wireshark-icon" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/wireshark.png">
+     </td>
+   </tr>  
+</table> 
 </table> 
       
-<h3>🤖 LInguagens e tecnologias que estou aprendendo!</h3>
+<h3>🤖 Linguagens e tecnologias que estudei um pouco sobre:</h3>
 
       
 
