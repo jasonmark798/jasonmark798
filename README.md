@@ -1,8 +1,8 @@
 # Hello World, sou o Cauã Ailton
 
-**`Desenvolvedor Front-end e Back-end`**
+**`DEstudante de Cybersecurity | Blue Team | SOC Analyst`**
 
-<p align="left"> Olá me chamo Cauã Ailton tenho atualmente 18 anos e dedico meu tempo ao desenvolvimento de habilidades técnicas e criativas, sempre explorando formas de transformar ideias em soluções digitais. Estudei sobre lógicas de programação, html e css, e javascript. Atualmente estudando sobre Node.js, Express e MySQL, entrando finalmente no mundo do back-end. Sou atualmente estudante do curso de Analíse e Desenvolvimento de Sistemas, cursando na faculdade UNINTER. Em breve mais atualizações!!</p>
+<p align="left"> Olá! me chamo Cauã estou estudando Análise e Desenvolvimento de Sistemas na UNINTER, atualmente direcionando meus estudos para a área de Cybersegurança, com foco em Blue Team e operações de SOC. </p>
 
 
   
